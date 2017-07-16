@@ -1,5 +1,6 @@
 Welcome to the cassiebot wiki!
-
+###TODO
+- add facebook messenger front-end http://www.girliemac.com/blog/2017/01/06/facebook-apiai-bot-nodejs/
 ### backend
 - didn't use google cloud functions to avoid google assistant lock-in
 - created an ec2 container using a custom community AMI that supports NodeJS - bitnami-nodejs-4.4.6-1-linux-ubuntu-14.04.3--
