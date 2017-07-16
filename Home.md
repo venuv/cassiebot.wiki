@@ -1,6 +1,7 @@
 Welcome to the cassiebot wiki!
 ### TODO
 - messenger bot needs https webhook. http://blog.mgechev.com/2014/02/19/create-https-tls-ssl-application-with-express-nodejs/ seems to work on localhost -- understand better and try on AWS
+- or do this - https://stackoverflow.com/questions/30957793/nodejs-ssl-bad-password-read
 - add facebook messenger front-end http://www.girliemac.com/blog/2017/01/06/facebook-apiai-bot-nodejs/
 - page access token -
  EAABojWCHBAYBAIRgItwRUVv986xPcDCwxZCmCDJotrZCnyBPh6BmbSKwnzIVHDlcZBmpBrhV4mdHGM1Kujcu32mA85AahDMmp03NQglem8opH6w0TOfZASfPRQhfT6NAleDoLLm6ZCQ3wsZBc41l4LhCew5pTPEvXN1yL5latpRwZDZD
